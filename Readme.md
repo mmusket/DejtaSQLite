@@ -1,6 +1,29 @@
-# SQLite Browser Explorer
+# DejtaSQLite
 
-This project is a lightweight, local-first SQLite explorer built entirely for the browser using TypeScript. 
+![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)
+
+A lightweight, browser-native SQLite explorer with painless JSON editing.
+---
+
+## Why DejtaSQLite?
+
+SQLite is everywhere — local apps, embedded systems, exported datasets, mobile backups. But opening and editing those files usually means installing a desktop app, fighting with a CLI, or uploading your data to some cloud tool you don't fully trust.
+
+**DejtaSQLite runs entirely in your browser. No install. No server. No upload.**
+
+Drop in a `.sqlite` or `.db` file and you're immediately browsing tables, running queries, and editing rows — including deeply nested JSON columns rendered in a full Monaco code editor with syntax highlighting and live validation.
+
+### Goals
+
+- **Zero friction** — open a file and go. History remembers your recent databases so reopening is one click.
+- **JSON as a first-class citizen** — if a column contains JSON, it opens in a proper code editor. Edit it like code, save it like data.
+- **Two views, one workflow** — switch between a full data grid (Table mode) and a compact ID list with a maximised editor (JSON mode) depending on what you're doing.
+- **Stays local** — your data never leaves your machine. Changes are written back directly to your file via the File System Access API.
+- **Resizable everything** — sidebar, editor panel, and ID list are all drag-resizable so you can shape the layout to your workflow.
+
+Built with React, TypeScript, Vite, Tailwind CSS, SQLite Wasm, and Monaco Editor.
+
+---
 
 ## Requirements
 

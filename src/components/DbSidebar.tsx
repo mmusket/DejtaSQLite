@@ -39,6 +39,12 @@ export function DbSidebar({ tables, selectedTable, onSelectTable }: DbSidebarPro
 
   return (
     <aside className="flex h-full w-full flex-col border-r border-neutral-200 bg-white dark:border-neutral-700 dark:bg-neutral-800">
+      {/* App name */}
+      <div className="shrink-0 border-b border-neutral-200 px-3 py-2 dark:border-neutral-700">
+        <span className="text-xs font-bold tracking-wide text-indigo-600 dark:text-indigo-400">
+          DejtaSQLite
+        </span>
+      </div>
       {/* DB header */}
       <div className="flex items-center gap-2 border-b border-neutral-200 px-3 py-3 dark:border-neutral-700">
         <span className="text-base">🗄</span>
